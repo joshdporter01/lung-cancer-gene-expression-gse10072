@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#   ignoring data/ as the GSE10072 data is public
+data/
